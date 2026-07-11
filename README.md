@@ -38,6 +38,7 @@ created_at, name, email, country_code, mobile_without_country_code, company, cit
 
 ## Project Structure
 
+```
 groweasy-csv-importer/
 ├── backend/
 │   ├── src/
@@ -52,12 +53,13 @@ groweasy-csv-importer/
 │   ├── .env.example
 │   └── package.json
 └── frontend/
-├── app/
-│   ├── components/    # StepIndicator, Upload, Preview, Results
-│   ├── utils/         # CRM field order
-│   ├── types.ts
-│   └── page.tsx
-└── package.json
+    ├── app/
+    │   ├── components/    # StepIndicator, Upload, Preview, Results
+    │   ├── utils/         # CRM field order
+    │   ├── types.ts
+    │   └── page.tsx
+    └── package.json
+```
 
 
 ## Local Setup
