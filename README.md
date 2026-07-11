@@ -119,6 +119,3 @@ npm run dev
 5. Gemini maps arbitrary column names to CRM fields intelligently
 6. Post-AI validation enforces all hard rules in code — enum values, skip logic, date validation
 7. Results returned as structured JSON with imported and skipped records
-
-## Position Applied For
-Software Developer — Full-Time
